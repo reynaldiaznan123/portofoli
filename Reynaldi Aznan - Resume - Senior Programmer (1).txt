@@ -1,0 +1,75 @@
+Reynaldi Aznan
+Senior Programmer
+
+Riau
++6287845081925
+
+I am capable of developing mobile applications, websites, and creating designs. I am persistent and never give up easily when it comes to seeking out the latest technological information, a habit I've maintained since I entered vocational high school (SMK) up to now
+
+
+PERSONAL INFORMATION
+  Address: , Riau, 
+  Nationality: 
+  Driving License: 
+  Hobbies: 
+
+SOCIAL PROFILES
+  * Telegram: @reyaznan
+
+SKILLS
+  PHP
+  Javascript
+  HTML
+  CSS
+  SCSS
+  Typescript
+  Android (Java dan Kotlin)
+  Go
+  Laravel
+  Codeigniter
+  Vue
+  Nuxt
+  JQuery
+  NestJS
+  Flutter
+  GoFiber
+  RESTFul API
+  Docker
+  Event-Driven Systems
+  MySQL
+  Redis
+  Framework NextJs
+
+WORK EXPERIENCE
+  * March 2017 – July 2017
+    Internship at Diskominfo, 
+      Developed a news portal system along with a Content Management System (CMS) using PHP 5.6. The system was designed to manage news content dynamically, featuring article management, categories, user access, and full control over the appearance and functionality of the news portal.
+
+  * April 2022 – October 2023
+    Senior Programmer at Riaukurir, 
+      Developed RiauKurir, a web and mobile-based application designed for courier and delivery services. The application supports order tracking, real-time status updates, and user-friendly interfaces for both customers and administrators.
+
+  * November 2023 – May 2025
+    Senior Programmer at Masjidpedia Inovasi Bersama, 
+      Developing Masjidpedia, a digital platform designed to support mosques with features such as prayer schedules, donation management, mosque profiles, and event announcements. The application aims to strengthen community engagement by providing accessible and user-friendly services through web and mobile platforms.
+
+  * January 2024 – 2025
+    Senior Programmer at Digitaloxi, 
+      Developed an Early Warning System (EWS) application for monitoring temperature sensors on R, S, and T phases (Busbar and Terminating) at PT. Deco Internusa Cermelang, currently in use by PT. PLN. The application functions to monitor temperatures in real time and provides early warnings of potential disturbances or failures in the electrical system.
+
+  * January 2025 – Present
+    Programming Lessons Teacher at Private, 
+      I also teach programming lessons for vocational school children and college students
+
+
+EDUCATION
+  * May 2018
+    SMK Mekanik Masmur,  High School Diploma
+
+    We studied how to develop applications and create graphic designs.We studied how to develop applications and create graphic designs.
+In application development, we used various programming languages including In application development, we used various programming languages including
+Pascal, C, C++, PHP, Visual Basic 6.0 (VB 6.0), and Visual Basic .NET (VB .NET).Pascal, C, C++, PHP, Visual Basic 6.0 (VB 6.0), and Visual Basic .NET (VB .NET).
+For graphic design, we primarily used Adobe Photoshop as our main tool. For graphic design, we primarily used Adobe Photoshop as our main tool.
+  * 
+    Hsi University,  Pendidikan Aqidah
+
